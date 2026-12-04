@@ -7,7 +7,7 @@
 - 👯 I’m looking to collaborate on React Projects
 
 - 📫 How to reach me :
-<br /> <a href="https://instagram.com/__.prxkxsh._"><img src="https://img.shields.io/badge/Instagram-1DA1F2?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+<br /> <a href="https://instagram.com/in.d.u_prakash/"><img src="https://img.shields.io/badge/Instagram-1DA1F2?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/indu-prakash-s?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
 ### I code in
